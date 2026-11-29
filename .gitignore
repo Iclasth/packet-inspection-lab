@@ -1,0 +1,69 @@
+# ==========================================
+# Arquivos temporarios, backups e logs
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+*.out
+
+# Saidas geradas por execucoes locais (ex.: relatorios de auditoria)
+# Dica: se quiser manter apenas 1 relatorio ficticio de exemplo no repo,
+# use a excecao logo abaixo (ex.: !reports/sample_report.txt)
+reports/
+output/
+!reports/sample_report.txt
+
+# ==========================================
+# Capturas de rede e dados de laboratorio
+# ==========================================
+# Evita subir dumps brutos ou dados reais da rede por engano
+*.pcap
+*.pcapng
+*.cap
+*.har
+
+# ==========================================
+# Segredos, credenciais e variaveis locais
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+known_hosts
+
+# ==========================================
+# Arquivos de sistema operacional e editores
+# ==========================================
+# Linux / GNOME / KDE
+.directory
+.Trash-*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code e outros editores
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
